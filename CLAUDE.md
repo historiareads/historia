@@ -124,7 +124,8 @@ Reader progress is saved in `localStorage` only (key: `historia-progress-${story
 ### Signature Component: Dialogue Bar
 - `background: rgba(6,4,2,0.88); backdrop-filter: blur(8px)`
 - Top decorative border: 1px gradient (transparent → gold 60% → transparent), plus a thinner 2nd line 2px above at 25% opacity
-- `padding: 20px 110px` to clear portrait circles
+- `padding-left: 110px` to clear the single portrait circle (left side only)
+- **Single portrait:** one character circle on the left only — swaps image/name when speaker changes, hidden during narration
 - Text appears letter by letter at 22ms/character; click skips to full text
 
 ### Reader-Specific Animations
