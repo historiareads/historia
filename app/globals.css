@@ -1,26 +1,49 @@
 @import "tailwindcss";
 
+/* ── Historia Design Tokens ── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-bg:           #0D0B08;
+  --color-surface:      rgba(14,10,6,0.9);
+  --color-dialogue-bar: rgba(6,4,2,0.88);
+  --color-gold:         #C9A84C;
+  --color-gold-muted:   rgba(201,168,76,0.4);
+  --color-gold-faint:   rgba(201,168,76,0.12);
+  --color-text:         #F5EDD8;
+  --color-text-muted:   rgba(245,237,216,0.55);
+  --color-text-dim:     rgba(245,237,216,0.25);
+  --color-crimson:      rgba(180,40,40,0.9);
+  --color-border:       rgba(201,168,76,0.15);
+  --color-border-hover: rgba(201,168,76,0.5);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg:           var(--color-bg);
+  --color-surface:      var(--color-surface);
+  --color-gold:         var(--color-gold);
+  --color-gold-muted:   var(--color-gold-muted);
+  --color-gold-faint:   var(--color-gold-faint);
+  --color-historia-text: var(--color-text);
+  --color-text-muted:   var(--color-text-muted);
+  --color-text-dim:     var(--color-text-dim);
+  --color-crimson:      var(--color-crimson);
+  --color-border:       var(--color-border);
+  --color-border-hover: var(--color-border-hover);
+
+  --font-cinzel:    var(--font-cinzel);
+  --font-garamond:  var(--font-garamond);
+  --font-inter:     var(--font-inter);
+
+  --radius-sm: 3px;
+  --radius:    6px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ── Base ── */
+html, body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  height: 100%;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+* {
+  box-sizing: border-box;
 }
