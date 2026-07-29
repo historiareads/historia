@@ -145,15 +145,34 @@ No story content is hardcoded. All content lives in Supabase. Use the seed scrip
 
 The project is built in Epics (see handoff doc Section 15). Always complete one Epic fully before starting the next, and ask for confirmation between Epics:
 
-1. Project Foundation (Next.js init, Supabase tables, Vercel deploy, seed Coming Soon stories)
-2. Design System & Shared Components
-3. Reader Page (core experience — typewriter, choices, consequences, retry)
-4. Story Detail Page
-5. Homepage
-6. Chapter 1 Content (seed script + real data)
-7. Polish & Launch Prep
-8. Chapters 2–5 (one at a time, user-pasted content)
-9. Auth & Payments (v2 — do not build until explicitly requested)
+- [x] **Epic 1** — Project Foundation (Next.js init, Supabase tables, Vercel deploy, seed Coming Soon stories)
+- [x] **Epic 2** — Design System & Shared Components
+- [ ] **Epic 3** — Reader Page ← current
+- [ ] **Epic 4** — Story Detail Page
+- [ ] **Epic 5** — Homepage
+- [ ] **Epic 6** — Chapter 1 Content (seed script + real data)
+- [ ] **Epic 7** — Polish & Launch Prep
+- [ ] **Epic 8** — Chapters 2–5 (one at a time, user-pasted content)
+- [ ] **Epic 9** — Auth & Payments (v2 — do not build until explicitly requested)
+
+---
+
+## Epic 3 Progress — Reader Page
+
+- [x] Layout shell (top bar, scene area, dialogue bar, exit overlay)
+- [x] Ken Burns zoom animation on scene image
+- [x] `<Image fill />` replacing raw `<img>` tag
+- [ ] **Next → State machine** (phase: title → reading → choice → consequence → retry → end)
+- [ ] Typewriter effect (22ms/char, skip-on-click, blinking cursor)
+- [ ] Image crossfade (400ms, two stacked `<Image>` elements)
+- [ ] Image preloading (next 3 sections)
+- [ ] Choice moment UI (4 buttons, 2×2 grid)
+- [ ] Consequence sequence (5 frames, crimson tint, frame counter)
+- [ ] Retry screen ("Is that the ending you want?")
+- [ ] Title/cover screen
+- [ ] Progress save to `localStorage`
+- [ ] Keyboard support (Space to advance, Escape to exit)
+- [ ] Wire to real Supabase data via `/api/story/[slug]/chapter/[n]`
 
 ---
 

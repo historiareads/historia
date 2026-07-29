@@ -81,3 +81,14 @@ html, body {
 .text-meta    { font-size: 12px; }
 .text-caption { font-size: 11px; }
 .text-micro-meta { font-size: 10px; }
+
+/* ── Reader Animations ── */
+@keyframes ken-burns {
+  from { transform: scale(1)    translate(0, 0); }
+  to   { transform: scale(1.06) translate(-1%, -1%); }
+}
+
+.animate-ken-burns {
+  animation: ken-burns 15s ease-in-out infinite alternate;
+  transform-origin: center center;
+}

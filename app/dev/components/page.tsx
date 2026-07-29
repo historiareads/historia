@@ -179,6 +179,7 @@ export default function ComponentsPage() {
               text-left px-3 py-2 rounded-[3px]
               font-meta text-meta
               transition-all duration-150
+              outline-none focus:outline-none focus-visible:outline-none
               ${selected === name
                 ? 'bg-[var(--color-gold-faint)] text-[var(--color-gold)] border border-[var(--color-border)]'
                 : 'text-[var(--color-text-muted)] hover:text-[var(--color-text)] hover:bg-[rgba(255,255,255,0.03)]'
